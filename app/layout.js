@@ -38,7 +38,8 @@ export default function RootLayout({ children }) {
             gtag('config', 'G-32VKFS31J4', { send_page_view: true });
           `}
         </Script>
-        <script async src="https://analytics.bidpilotos.com/p.js"></script>
+        {/* <script async src="https://analytics.bidpilotos.com/p.js"></script> */}
+        <script async src="https://www.prospectsgen.com/mg.js"></script>
       </head>
 
       <body className={jakarta.className}>
