@@ -128,7 +128,7 @@ export default function Footer() {
             <ul className="space-y-5">
               <li className="flex gap-3">
                 <MapPin className="w-5 h-5 text-blue-400 flex-shrink-0 mt-0.5" />
-                <span>Barsha Heights, Dubai, UAE</span>
+                <span>Sambhav IT Park, MIDC Colony, Raheja Gardens, Thane, Maharashtra 400604</span>
               </li>
               {/* <li className="flex gap-3">
                 <Phone className="w-5 h-5 text-blue-400 flex-shrink-0 mt-0.5" />
